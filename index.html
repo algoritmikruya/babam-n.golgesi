@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Babamın Gölgesi - Proje Sunumu</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #fcfcfc;
+            color: #333;
+        }
+        h1, h2, h3 {
+            font-family: 'Playfair Display', serif;
+        }
+        .card {
+            background: white;
+            border: 1px solid #eee;
+            transition: all 0.3s ease;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+            border-color: #ddd;
+        }
+        .hero-image-container {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 12px;
+            margin: 30px 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+            background-color: #f3f4f6;
+        }
+        .hero-image-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+        .btn-download {
+            background-color: #000;
+            color: #fff;
+            padding: 12px 24px;
+            border-radius: 99px;
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            transition: all 0.3s;
+        }
+        .btn-download:hover {
+            background-color: #333;
+            transform: scale(1.05);
+        }
+        .character-avatar {
+            width: 80px;
+            height: 80px;
+            background: #f9f9f9;
+            border: 1px solid #eee;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 1rem;
+            color: #111;
+            font-weight: 600;
+            font-size: 1.25rem;
+        }
+    </style>
+</head>
+<body class="antialiased">
+
+    <!-- Header / Navigasyon -->
+    <header class="fixed w-full top-0 bg-white/80 backdrop-blur-md z-50 border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <div class="text-xl font-bold tracking-tighter uppercase">TABİİ <span class="font-light">Orijinal</span></div>
+            <nav class="hidden md:flex space-x-8 text-sm font-medium text-gray-500 uppercase tracking-widest">
+                <a href="#proje" class="hover:text-black transition">Proje</a>
+                <a href="#hikaye" class="hover:text-black transition">Hikaye</a>
+                <a href="#karakterler" class="hover:text-black transition">Karakterler</a>
+                <a href="#mekan" class="hover:text-black transition">Mekan</a>
+                <a href="https://drive.google.com/file/d/1RPvMM3hpr4HkpFt_okga5Risu_LVdHRE/view?usp=drive_link" target="_blank" class="text-black font-bold border-b-2 border-black">Proje Dosyası</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="pt-32 pb-20 px-6">
+        <div class="max-w-5xl mx-auto">
+            
+            <!-- Hero Bölümü -->
+            <section id="proje" class="text-center mb-24">
+                <h1 class="text-6xl md:text-8xl mb-4 text-gray-900 leading-tight">Babamın Gölgesi</h1>
+                <p class="text-xl md:text-2xl text-gray-400 italic mb-8">"Bazı sırlar toprağa saklanır. Bazıları ise ruhlara kazınır."</p>
+                
+                <!-- ANA GÖRSEL -->
+                <div class="hero-image-container">
+                    <img src="https://raw.githubusercontent.com/algoritmikruya/dikey-platform-sunum/refs/heads/main/ChatGPT%20Image%2016%20S%CC%A7ub%202026%2018_50_36.png" alt="Babamın Gölgesi Ana Görsel">
+                </div>
+
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 mt-12 text-sm uppercase tracking-widest text-gray-600 border-t border-b border-gray-100 py-8">
+                    <div>
+                        <span class="block font-bold text-black mb-1">Tür</span>
+                        Dram / Aile / Gizem
+                    </div>
+                    <div>
+                        <span class="block font-bold text-black mb-1">Bölüm</span>
+                        10 Bölüm (40 dk)
+                    </div>
+                    <div>
+                        <span class="block font-bold text-black mb-1">Mekan</span>
+                        Kapadokya
+                    </div>
+                    <div>
+                        <span class="block font-bold text-black mb-1">Yapım</span>
+                        Gökçe Ajans Ltd. Şti.
+                    </div>
+                </div>
+                
+                <!-- Proje Dosyası İndirme Butonu -->
+                <div class="mt-12 text-center">
+                    <a href="https://drive.google.com/file/d/1RPvMM3hpr4HkpFt_okga5Risu_LVdHRE/view?usp=drive_link" target="_blank" class="btn-download">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"></path><polyline points="7 10 12 15 17 10"></polyline><line x1="12" y1="15" x2="12" y2="3"></line></svg>
+                        PROJE DOSYASINI İNDİR (PDF)
+                    </a>
+                </div>
+
+                <div class="mt-8 flex flex-col items-center gap-1">
+                    <div class="text-sm uppercase tracking-widest text-gray-400">
+                        YAPIMCI: <span class="text-black font-semibold">SELÇUK ÖZSOY</span>
+                    </div>
+                    <div class="text-sm uppercase tracking-widest text-gray-400">
+                        SENARİST: <span class="text-black font-semibold">ŞEBNEM İLKER</span>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Hikaye Özeti -->
+            <section id="hikaye" class="mb-32">
+                <div class="max-w-3xl mx-auto">
+                    <h2 class="text-4xl mb-8 text-center italic">Hikâye Özeti</h2>
+                    <div class="space-y-6 text-lg text-gray-700 leading-relaxed text-center">
+                        <p>
+                            Kapadokya'nın kadim vadilerinde, balonların her sabah gökyüzüne yükseldiği o sessiz topraklarda, yaşar Mehmet Kara. Üç çocuklu bir baba. Karısını kaybetmiş bir adam. Ve artık bir katildir. Ya da öyle sanılır.
+                        </p>
+                        <p>
+                            Çünkü Mehmet, işlemediği bir suçu üstlenmiştir. Taş ocağında yaşanan ölümlü kazanın ardından, yatalak annesinin başında yapayalnız kalacağını söyleyen genç bir işçinin gözyaşlarına yenilmiş, vicdanının sesini dinlemiştir. Herkesin önünde suçu kabul etmiş, çocuklarını babasız, kendini onursuz bırakmıştır.
+                        </p>
+                        <p>
+                            Ama gerçek, Kapadokya'nın taş duvarları gibi sağlamdır ve saklansa da bir gün ortaya çıkmayı bekleyecektir. Çok geçmeden, genç işçi Ali'nin anlattığı hiçbir şeyin doğru olmadığı ortaya çıkacaktır. Sadece kumar borçları, bir cinayet ve Mehmet'in vicdanını kullanan bir yalancı. Ve o zaman herkes, yanlış kişiye öfkeli olduğunu anlayacaktır.
+                        </p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Karakterler Bölümü -->
+            <section id="karakterler" class="mb-32">
+                <h2 class="text-4xl mb-12 text-center italic">Ana Karakterler</h2>
+                <div class="grid md:grid-cols-2 gap-8">
+                    
+                    <!-- Mehmet Kara -->
+                    <div class="card p-8 rounded-2xl flex flex-col items-center text-center">
+                        <div class="character-avatar">MK</div>
+                        <h3 class="text-2xl font-bold mb-2">MEHMET KARA</h3>
+                        <p class="text-sm text-gray-400 uppercase tracking-widest mb-4">Baba / Fedakar</p>
+                        <p class="text-gray-600 leading-relaxed italic text-sm">
+                            Vicdanının esiri olmuş, dürüst ve fedakar bir baba. Çocukları için onurundan vazgeçen, Kapadokya'nın sessiz ama derin karakteri.
+                        </p>
+                    </div>
+
+                    <!-- Ali -->
+                    <div class="card p-8 rounded-2xl flex flex-col items-center text-center">
+                        <div class="character-avatar">A</div>
+                        <h3 class="text-2xl font-bold mb-2">ALİ</h3>
+                        <p class="text-sm text-gray-400 uppercase tracking-widest mb-4">Genç İşçi / Yalancı</p>
+                        <p class="text-gray-600 leading-relaxed italic text-sm">
+                            Mehmet'in vicdanını kullanarak kendi suçunu ona yükleyen, yalanlar üzerine bir hayat kuran genç ve hırslı taş ocağı işçisi.
+                        </p>
+                    </div>
+
+                    <!-- Elif -->
+                    <div class="card p-8 rounded-2xl flex flex-col items-center text-center">
+                        <div class="character-avatar">E</div>
+                        <h3 class="text-2xl font-bold mb-2">ELİF</h3>
+                        <p class="text-sm text-gray-400 uppercase tracking-widest mb-4">Kız Evlat / Araştırmacı</p>
+                        <p class="text-gray-600 leading-relaxed italic text-sm">
+                            Babasının masumiyetine inanan ve gerçeği ortaya çıkarmak için her şeyi riske atan, zeki ve pes etmeyen genç bir kadın.
+                        </p>
+                    </div>
+
+                    <!-- Yusuf -->
+                    <div class="card p-8 rounded-2xl flex flex-col items-center text-center">
+                        <div class="character-avatar">Y</div>
+                        <h3 class="text-2xl font-bold mb-2">YUSUF</h3>
+                        <p class="text-sm text-gray-400 uppercase tracking-widest mb-4">Oğul / Öfkeli</p>
+                        <p class="text-gray-600 leading-relaxed italic text-sm">
+                            Babasının "katil" damgası yemesini kabullenemeyen, hayal kırıklığı ve öfke arasında sıkışmış Mehmet'in büyük oğlu.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- Mekan ve Görsel Dünya -->
+            <section id="mekan" class="mb-32">
+                <h2 class="text-4xl mb-8 italic text-center">Görsel Dünya</h2>
+                <div class="grid md:grid-cols-2 gap-12 items-center">
+                    <div class="space-y-4 text-gray-600 leading-relaxed text-lg">
+                        <p>
+                            Dizide, Kapadokya’nın mistik atmosferi hikâyenin bir parçasıdır. Gündüzlerin aydınlığı ile gecelerin gizemi, Mehmet’in iç dünyasındaki çatışmayı yansıtır.
+                        </p>
+                        <ul class="list-disc pl-5 space-y-2">
+                            <li>Mahalle kültürü: Çayhane, pazar, kapı önü sohbetleri.</li>
+                            <li>Taş ocağı: Dramın başladığı, gerçeğin gömüldüğü yer.</li>
+                        </ul>
+                    </div>
+                    <div class="hero-image-container bg-gray-100 italic text-sm">
+                         <img src="https://raw.githubusercontent.com/algoritmikruya/dikey-platform-sunum/refs/heads/main/ChatGPT%20Image%2016%20S%CC%A7ub%202026%2018_50_36.png" alt="Atmosfer Görseli" style="filter: brightness(0.8) sepia(0.2);">
+                    </div>
+                </div>
+            </section>
+
+            <!-- Footer -->
+            <footer class="border-t border-gray-100 pt-12 text-center text-gray-400 text-xs uppercase tracking-widest">
+                <p class="mb-2">&copy; 2026 GÖKÇE AJANS LTD. ŞTİ.</p>
+                <p>TABİİ PLATFORMU SUNUM DOSYASI</p>
+            </footer>
+
+        </div>
+    </main>
+
+    <script>
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const targetId = this.getAttribute('href');
+                if(targetId.startsWith('#')) {
+                    const target = document.querySelector(targetId);
+                    if (target) {
+                        window.scrollTo({
+                            top: target.offsetTop - 100,
+                            behavior: 'smooth'
+                        });
+                    }
+                }
+            });
+        });
+    </script>
+</body>
+</html>
